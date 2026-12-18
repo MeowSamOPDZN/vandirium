@@ -1,11 +1,34 @@
+---
+license: mit
+language: [en]
+library_name: transformers
+pipeline_tag: text-generation
+tags:
+  - llama
+  - text-generation
+  - multimodal
+  - any-to-any
+  - image-to-text
+  - text-to-image
+  - from-scratch
+  - fsdp
+  - aimytog
+datasets:
+  - HuggingFaceFW/fineweb
+  - HuggingFaceFW/fineweb-edu
+---
+
 # Vandirium
 
-Vandirium, your personal AI assistant powered by MNAI 6, by MeowSamOPDZN Studio.
+Vandirium, your personal AI assistant powered by MNAI 6, by Meowqara.
 
 Meet Vandirium, your personal AI assistant. Chat with MNAI 6, create images in the Image Studio, and let the Vandirium desktop agent work on your PC for you.
 
-**Website:** https://vandirium.vercel.app/ (launching soon)
+Vandirium is a product of Meowqara, a technology corporation under MeowSamOPDZN Studio. S1mzzy is the new name of MeowSamOP DZN.
+
+**Website:** https://vandirium.vercel.app/
 **Desktop app:** [Vandirium Desktop](https://github.com/MeowSamOPDZN/vandirium-desktop)
+**Meowqara:** https://meowqara.vercel.app/
 
 ## What it does
 
